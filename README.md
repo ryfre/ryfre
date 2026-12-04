@@ -16,4 +16,4 @@ I'm a junior full-stack developer in Crystal Lake, IL, building web apps with **
 
 JavaScript · React · Redux Toolkit · Node.js · Express · PostgreSQL · SQL · HTML & CSS · Git · Vitest · React Testing Library · Vercel
 
-📫 I'm looking for my first full-stack or front-end developer role. You can reach me on [LinkedIn](https://www.linkedin.com/in/ryan-freimuth-138613162/).
+📫 I'm looking for my first full-stack or front-end developer role. You can reach me on [LinkedIn](https://www.linkedin.com/in/ryan-freimuth/).
